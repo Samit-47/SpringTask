@@ -1,0 +1,79 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+###
+GET http://localhost:8080/api/task
+
+###
+POST http://localhost:8080/api/task
+content-type: application/json
+
+{
+  "title": "Java pptx",
+  "description": "For showing up the progress report types",
+  "status": "IN_PROGRESS",
+  "dueDate": "2026-14-12"
+}
+
+###
+POST http://localhost:8080/api/task
+content-type: application/json
+
+{
+"title": "Cooking",
+"description": "Something something",
+"status": "IN_PROGRESS",
+"dueDate": "2026-12-22"
+}
+
+###
+POST http://localhost:8080/api/task
+content-type: application/json
+
+{
+"title": "Game",
+"description": "Installing",
+"status": "COMPLETED",
+"dueDate": "2026-10-30"
+}
+
+### throws 500 internal server Error
+POST http://localhost:8080/api/task
+content-type: application/json
+
+{
+  "title": "coding",
+  "description": "mini project building",
+  "status": "DONE",
+  "dueDate": "2026-09-20"
+}
+
+### throws internal server error
+POST http://localhost:8080/api/task
+content-type: application/json
+
+{
+
+  "description": "For showing up the progress report types",
+  "status": "IN_PROGRESS"
+}
+
+###
+PUT http://localhost:8080/api/task/1
+content-type: application/json
+
+{
+  "title": "java pptx",
+  "description": "Progress Report",
+  "status": "PENDING",
+  "dueDate": "2026-11-31"
+}
+
+###
+GET http://localhost:8080/api/task/1
+
+###
+DELETE http://localhost:8080/api/task/3
+
+###
